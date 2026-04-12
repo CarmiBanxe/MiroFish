@@ -1,0 +1,10 @@
+[lint]
+select = ["E", "F", "W"]
+ignore = [
+    "E501",   # line too long (handled separately)
+    "E402",   # module-level import not at top (intentional in Flask app init)
+    "E741",   # ambiguous variable name (existing code)
+    "F841",   # local variable assigned but never used (existing code)
+    "W291",   # trailing whitespace (handled by formatter)
+    "E722",   # bare except (existing error handling patterns)
+]
